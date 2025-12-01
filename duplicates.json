@@ -1,0 +1,1796 @@
+{
+  "scanned_files": 8314,
+  "groups": [
+    {
+      "size_bytes": 432,
+      "saved_if_dedup_bytes": 432,
+      "files": [
+        "E:\\Apex/EasyAntiCheat/Settings.json",
+        "E:\\Apex/EasyAntiCheat/SettingsDX11.json"
+      ]
+    },
+    {
+      "size_bytes": 6300,
+      "saved_if_dedup_bytes": 6300,
+      "files": [
+        "E:\\Apex/__Installer/directx/eula/es_ES.txt",
+        "E:\\Apex/__Installer/directx/eula/es_MX.txt"
+      ]
+    },
+    {
+      "size_bytes": 5452,
+      "saved_if_dedup_bytes": 5452,
+      "files": [
+        "E:\\Apex/__Installer/directx/eula/pt_BR.txt",
+        "E:\\Apex/__Installer/directx/eula/pt_PT.txt"
+      ]
+    },
+    {
+      "size_bytes": 10231,
+      "saved_if_dedup_bytes": 10231,
+      "files": [
+        "E:\\Apex/__Installer/vc/vc2010sp1/eula/es_ES.rtf",
+        "E:\\Apex/__Installer/vc/vc2010sp1/eula/es_MX.rtf"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1725024,
+      "files": [
+        "E:\\Apex/materials/correction/__master_color_grade.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/rare_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/menu.raw_hdr",
+        "E:\\Apex/materials/correction/mp_canyonlands_hdr.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 14662704,
+      "files": [
+        "E:\\Apex/materials/correction/blank.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ash/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/season01_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/beasthunter_legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v21_heroknight01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v24_risecontact01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/epic_v24_halloween01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/epic_rebelbiker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/rare_v21_rebelfreed01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/beasthunter_legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/s10e02_rare_v21_monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/season02_event02_legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v24_halloween01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/s10e02_rare_v21_monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/husaria/rare_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_rebelbiker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/rare_v22_partymask01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/madmaggie/epic_rebelbiker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/beasthunter_legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_rebelbiker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v24_cosmicmerc01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/mythic_v23_outbeast02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/beasthunter_legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_rebelbiker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v24_halloween01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/legendary_2019valentines.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/rare_v22_partymask01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_rebelbiker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/rare_v21_rebelfreed01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark09.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized08.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized09.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized11.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/item01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/team01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/template/rare_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/rare_v22_partymask01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/s10e02_rare_v21_monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v24_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v24_riseegobp01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/rare_v22_partymask01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/s10e02_rare_v21_monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/season02_event02_legendary_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 862512,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/alter/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 8625120,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/alter/epic_v24_cosmicaugment01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/alter/epic_v24_maniadark01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/mythic_v24_maniavillain01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_v24_cosmicaugment01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicaugment01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmad07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmerc01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmerc02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmerc03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmerc04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmerc05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmicmerc06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmictechno01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmictechno02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmictechno03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmictechno04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmictechno05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_cosmictechno06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniadark08.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_manialight04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_manialight05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_manialight07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_manialight08.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_manialight09.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniaworld01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniaworld02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniaworld03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniaworld04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniaworld05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_maniaworld06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_onesies07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riselocker07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v25_creator05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v24_maniaworld01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v24_maniaworld02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v24_maniaworld03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/alter/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/epic_v23_sports01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/alter/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/epic_v24_maniavillain01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ash/amazon11_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ash/s11e01_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ash/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ash/pic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v23_anniversary01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ash/epic_v23_christmas01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_v23_christmas01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ash/epic_v23_raga01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/epic_v23_ragb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/common_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ballistic/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ballistic/epic_v23_outurbana01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v23_outurbanb01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1293768,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ballistic/epic_v24_riseego01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/epic_v24_riseego01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/epic_v24_riseego01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/epic_v24_riseego01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v24_riseego01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/rare_v24_silverstorm01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/madmaggie/epic_v24_risecontact01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v24_risecontact01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_v24_risecontact01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v24_risecontact01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ballistic/epic_v24_riselocker01.raw_hdr",
+        "E:\\Apex/materials/correction/mp_rr_divided_mu1.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/ballistic/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/ballistic/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/common_04.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 862512,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_lunarnewyear01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/epic_v22_partymusic01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v22_goldenweek01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v22_opalien01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v23_anniversary01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/epic_v23_outurbana01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v23_outurbana01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/epic_v23_resharb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v21_herohunter01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v22_magicwitch01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v22_partymusic01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v23_resharb01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/epic_v24_maniavillain01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/epic_v24_maniadark01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 718760,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/psplus04_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/psplus06_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/psplus06_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/psplus05_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/psplus07_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/psplus05_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 862512,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/s03bp_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bangalore/s04bp_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/s04bp_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/s04bp_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/s04bp_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/s04bp_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/s04bp_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1725024,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/s04e02_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/s11e01_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/s05bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/s05bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/s06bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/s06e01_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/s07bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/s06bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/season01_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/season02_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 718760,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bangalore/season02_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v22_magicgoth01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/legendary_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bloodhound/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/rare_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bloodhound/s08e01_GoldenWeek_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/s08e01_goldenweek_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/s08e01_goldenweek_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bloodhound/s10e01_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/bloodhound/s10e02_epic_v21_monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/s10e01_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/s10e02_epic_v21_monsters.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/bloodhound/season02_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/season02_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/legendary_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/common_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/rare_v22_magicwitch01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/rare_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/epic_v22_partymusic01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/legendary_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/legendary_04.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/catalyst/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/catalyst/rare_03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/common_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v22_huntersafari01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v23_ragarmy01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v22_opalien01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v23_resanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v23_resdopa01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v23_voidescape01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/epic_v23_voidknights01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/psplus03_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/psplus02_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/psplus03_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1150016,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/s03bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/s10e01_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/caustic/s10e02_epic_v21_monsters.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v22_huntersafari01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v23_resanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v23_resdopb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/rare_03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/caustic/season01_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/season01_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/season01_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1725024,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/conduit/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/rare_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v23_gala01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/conduit/epic_v23_raga01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_outbeast01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1006264,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/conduit/epic_v23_streetwear01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ragold07.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 862512,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/conduit/epic_v24_fluorescenttech01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v25_creator01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v25_creator02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v25_creator03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v25_creator04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v25_creator06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v24_fluorescenttech01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/conduit/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/conduit/legendary_03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/common_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v22_huntersafari01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v22_magicgoth01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v22_magicsnowbeast01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v22_opalien01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v22_partymusic01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/epic_v23_resdopa01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_resanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_resdopa01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/legendary_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/legendary_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/psplus04_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/legendary_03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/rare_tbd_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/madmaggie/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/madmaggie/rare_v22_magicsnowbeast01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/crypto/s03bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/epic_v23_lunarnewyear02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/psplus14_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/psplus13_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v21_heroknight01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v23_resdopa01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/fuse/epic_v22_opalien01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v22_opmech01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1293768,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/fuse/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/fuse/s09e01_v21_highenergy.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/psplus11_rare_v21_pspack.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/s09e01_v21_PSPack.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/s10e02_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/s07bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/psplus11_rare_v21_pspack.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/s07bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/s09e01_v21_PSPack.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/fuse/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/season02_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/fuse/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/common_03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/fuse/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/common_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v21_heroknight01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v22_queensguard01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v23_ragb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v23_resharb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/rare_v21_tropical01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v23_outbeast01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/rare_v23_cyberpunk01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v23_voidescape01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/epic_v24_onesies01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v23_voidsinister01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/gibraltar/s04bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/s04bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/s04bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/s04bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/s03bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/gibraltar/s07bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/s07bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/gibraltar/s10bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/gibraltar/s10e02_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 862512,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/horizon/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/s10bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/s11e01_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/s07bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/s09_v20_Arenas.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/s09e02_epic_v20_arenas.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/horizon/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/psplus14_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/horizon/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v22_partymusic01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v22_opalien01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/rare_v22_magicsnowbeast01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/horizon/epic_v23_outnoir01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v23_outnoir01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/horizon/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/horizon/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/lifeline/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/legendary_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v22_goldenweek01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v23_resdopb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/mp_cloudcity_hdr.raw_hdr",
+        "E:\\Apex/materials/correction/mp_rr_desertlands_mu1_hdr.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v22_hunterpredator01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v22_magicgoth01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v23_streetwear02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v24_cosmicmad02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/epic_v24_risecontact01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/lifeline/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/lifeline/rare_04.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/lifeline/season01_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v21_heroknight01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_gala01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_ragarmy01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v23_ragarmy01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_voidescape01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/epic_v23_voidsinister01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/loba/psplus08_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/s11e01_rare_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/loba/s06bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/loba/s07e02_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/madmaggie/epic_v23_resdopa01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v23_resdopa01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/madmaggie/s12_epic_rebel_biker.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/rare_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/mirage/epic_v21_heroanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/epic_v23_resdopb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/s11bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/mirage/epic_v22_magicgoth01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/rare_v22_magicwitch01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/mirage/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/mirage/rare_04.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 718760,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/newcastle/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v22_magicgoth01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v22_magicsnowbeast01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v22_partybeach01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v23_resdopb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/rare_v23_resdopa01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v23_voidknights01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v24_maniadark01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/epic_v24_maniavillain01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/newcastle/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/newcastle/rare_04.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/octane/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v21_heroanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v22_queensguard01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/rare_v22_ghoul01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/octane/s09_algs_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/octane/s09e01_v21_highenergy.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/pathfinder/amazon12_rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/s08bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v21_rebelfreed01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v22_goldenweek01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v22_opalien01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/pathfinder/epic_v23_resdopa01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/rampart/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/rare_v22_magicwitch01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v22_huntersafari01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v22_partymusic01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v22_partymask01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/rare_v22_ophitman01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v23_raga01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/rampart/epic_v23_resanime01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1293768,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/revenant/common_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/common_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/common_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v21_heroanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v22_huntersafari01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/revenant/epic_v22_queensguard01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/mythic_v23_resanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/rare_v22_magicwitch01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/revenant/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/s10e01_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/s10e02_epic_v21_monsters.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/revenant/s07bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/revenant/s07e02_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/seer/epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/s10bp_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/seer/epic_v21_herohunter01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/seer/epic_v23_resharb01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 575008,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_cge_cloud9.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_cge_navi.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_cge_nrg.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_cge_teamliquid.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_cge_tsm.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v22_opneon01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v22_opneon02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/legendary_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/common_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_anniversary08.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_outnoir01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_outnoir02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s18_diamond.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s19_diamond.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s18_master.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s19_master.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s18_predator.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s19_predator.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 862512,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s20_diamond.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_manialight03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s21_diamond.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s21_master.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s21_predator.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s22_diamond.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s23_diamond.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s20_master.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s22_master.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s23_master.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v23_ranked_s20_predator.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s22_predator.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_ranked_s23_predator.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_anniversary02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_anniversary03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_anniversary04.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1868776,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseegobp07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/epic_v24_riseenergized10.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 4025056,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery06.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery07.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery08.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery09.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery10.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery11.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery12.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery13.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery14.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery15.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery16.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery17.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery18.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery19.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery20.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery21.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery22.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery23.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery24.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery25.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery26.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery27.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery28.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/shared/lgnd_v22_mastery29.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/valkyrie/epic_v23_voidswap01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/epic_v24_maniadark01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 1150016,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/valkyrie/legendary_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/legendary_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/legendary_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/rare_02.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/rare_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/rare_04.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/valkyrie/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/vantage/common_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/rare_05.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/vantage/common_05.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/epic_v23_resdopb01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 287504,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/vantage/epic_v22_magicwitch01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/epic_v22_partymusic01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/legendary_03.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/vantage/rare_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/vantage/rare_02.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 431256,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v22_magicgoth01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v22_opmech01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v22_queensguard01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v23_raga01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v23_streetwear01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/epic_v24_maniadark01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wattson/legendary_03.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/season02_epic_01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wattson/s08bp_epic_01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wattson/s09e01_v21_highenergy.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v21_rebelfreed01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/rare_v22_magicwitch01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v23_outurbanb01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v23_void01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v23_resanime01.raw_hdr",
+        "E:\\Apex/materials/correction/gcards/wraith/epic_v23_resdopb01.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/mp_canyonlands_mu2b_hdr.raw_hdr",
+        "E:\\Apex/materials/correction/mp_olympus.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 143752,
+      "saved_if_dedup_bytes": 143752,
+      "files": [
+        "E:\\Apex/materials/correction/mp_lobby_02_hdr.raw_hdr",
+        "E:\\Apex/materials/correction/mp_rr_desertlands_originalhu_hdr.raw_hdr"
+      ]
+    },
+    {
+      "size_bytes": 3632,
+      "saved_if_dedup_bytes": 3632,
+      "files": [
+        "E:\\Apex/media/ftu_intro_captions.txt",
+        "E:\\Apex/media/ftu_intro_int_captions.txt"
+      ]
+    },
+    {
+      "size_bytes": 80417460,
+      "saved_if_dedup_bytes": 80417460,
+      "files": [
+        "E:\\Apex/media/reactive_weapons/flatline_react_s20_rt03.bik",
+        "E:\\Apex/media/reactive_weapons/inspect_test.bik"
+      ]
+    },
+    {
+      "size_bytes": 2896836,
+      "saved_if_dedup_bytes": 2896836,
+      "files": [
+        "E:\\Apex/media/reactive_weapons/hover_test.bik",
+        "E:\\Apex/media/reactive_weapons/r97_react_v20_ascension_rt02_hover.bik"
+      ]
+    },
+    {
+      "size_bytes": 53288,
+      "saved_if_dedup_bytes": 639456,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_heist_mask_bangalore.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_caustic.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_crypto.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_gibraltar.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_lifeline.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_loba.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_mirage.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_octane.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_pathfinder.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_rampart.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_revenant.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_wattson.starpak",
+        "E:\\Apex/paks/Win64/charm_heist_mask_wraith.starpak"
+      ]
+    },
+    {
+      "size_bytes": 61480,
+      "saved_if_dedup_bytes": 122960,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_origamiflyer_gold.starpak",
+        "E:\\Apex/paks/Win64/charm_origamiflyer_multi.starpak",
+        "E:\\Apex/paks/Win64/charm_origamiflyer_silver.starpak"
+      ]
+    },
+    {
+      "size_bytes": 57384,
+      "saved_if_dedup_bytes": 229536,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_apex_theme_v21_scavenger_island_nessie01.starpak",
+        "E:\\Apex/paks/Win64/charm_apex_theme_v21_scavenger_island_nessie02.starpak",
+        "E:\\Apex/paks/Win64/charm_apex_theme_v21_scavenger_island_nessie03.starpak",
+        "E:\\Apex/paks/Win64/charm_apex_theme_v21_scavenger_island_nessie04.starpak",
+        "E:\\Apex/paks/Win64/charm_apex_theme_v21_scavenger_island_nessie05.starpak"
+      ]
+    },
+    {
+      "size_bytes": 49192,
+      "saved_if_dedup_bytes": 196768,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_s09_omamori_01.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_01_rc01.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_01_rc02.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_01_rc03.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_01_rc04.starpak"
+      ]
+    },
+    {
+      "size_bytes": 49192,
+      "saved_if_dedup_bytes": 196768,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_s09_omamori_02.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_02_rc01.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_02_rc02.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_02_rc03.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_02_rc04.starpak"
+      ]
+    },
+    {
+      "size_bytes": 49192,
+      "saved_if_dedup_bytes": 196768,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_s09_omamori_03.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_03_rc01.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_03_rc02.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_03_rc03.starpak",
+        "E:\\Apex/paks/Win64/charm_s09_omamori_03_rc04.starpak"
+      ]
+    },
+    {
+      "size_bytes": 790648,
+      "saved_if_dedup_bytes": 790648,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_apex_theme_v23_ragknight_ragknight01.opt.starpak",
+        "E:\\Apex/paks/Win64/charm_apex_theme_v23_voidknights_voidknights03.opt.starpak"
+      ]
+    },
+    {
+      "size_bytes": 659576,
+      "saved_if_dedup_bytes": 659576,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_apex_mode_v24_br_rankplayer_s21_master01.opt.starpak",
+        "E:\\Apex/paks/Win64/charm_apex_mode_v24_br_rankplayer_s23_master01.opt.starpak"
+      ]
+    },
+    {
+      "size_bytes": 36888,
+      "saved_if_dedup_bytes": 184440,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_loot_gem.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_blue.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_cyan.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_purple.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_red.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_royalblue.starpak"
+      ]
+    },
+    {
+      "size_bytes": 36888,
+      "saved_if_dedup_bytes": 147552,
+      "files": [
+        "E:\\Apex/paks/Win64/charm_loot_gem_green.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_lime.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_orange.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_pink.starpak",
+        "E:\\Apex/paks/Win64/charm_loot_gem_yellow.starpak"
+      ]
+    },
+    {
+      "size_bytes": 122920,
+      "saved_if_dedup_bytes": 122920,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_crypto_rare_v21_rebelfreed01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_seer_rare_v21_rebelfreed01.starpak"
+      ]
+    },
+    {
+      "size_bytes": 98344,
+      "saved_if_dedup_bytes": 98344,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_horizon_psplus11_rare_v21_pspack.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_pathfinder_psplus11_rare_v21_pspack.starpak"
+      ]
+    },
+    {
+      "size_bytes": 94248,
+      "saved_if_dedup_bytes": 94248,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_octane_psplus05_rare_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_wattson_psplus05_rare_01.starpak"
+      ]
+    },
+    {
+      "size_bytes": 233512,
+      "saved_if_dedup_bytes": 233512,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_bloodhound_s08e01_goldenweek_epic_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_octane_s08e01_goldenweek_epic_01.starpak"
+      ]
+    },
+    {
+      "size_bytes": 8216,
+      "saved_if_dedup_bytes": 98592,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_caustic_beasthunter_legendary_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_maggie_legendary_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_maggie_legendary_02.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_maggie_legendary_03.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_maggie_legendary_04.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_maggie_legendary_05.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_octane_beasthunter_legendary_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_pathfinder_beasthunter_legendary_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_legendary_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_legendary_02.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_legendary_03.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_legendary_04.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_legendary_05.starpak"
+      ]
+    },
+    {
+      "size_bytes": 8216,
+      "saved_if_dedup_bytes": 32864,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_template_common_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_common_02.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_common_03.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_common_04.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_common_05.starpak"
+      ]
+    },
+    {
+      "size_bytes": 24616,
+      "saved_if_dedup_bytes": 49232,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_horizon_epic_v24_halloween01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_pathfinder_epic_v24_halloween01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_shared_team01.starpak"
+      ]
+    },
+    {
+      "size_bytes": 12328,
+      "saved_if_dedup_bytes": 12328,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_template_rare_01.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_rare_03.starpak"
+      ]
+    },
+    {
+      "size_bytes": 12328,
+      "saved_if_dedup_bytes": 12328,
+      "files": [
+        "E:\\Apex/paks/Win64/gcard_frame_template_rare_04.starpak",
+        "E:\\Apex/paks/Win64/gcard_frame_template_rare_05.starpak"
+      ]
+    },
+    {
+      "size_bytes": 1301719,
+      "saved_if_dedup_bytes": 1301719,
+      "files": [
+        "E:\\Apex/paks/Win64/root_lgnd_skins_humans_class_heavy_pilot_heavy_pathfinder.rpak",
+        "E:\\Apex/paks/Win64/root_lgnd_skins_titans_buddy_titan_buddy.rpak"
+      ]
+    },
+    {
+      "size_bytes": 7280,
+      "saved_if_dedup_bytes": 7280,
+      "files": [
+        "E:\\Apex/paks/Win64/root_lgnd_skins_humans_class_medium_dummy_v20_base_w.rpak",
+        "E:\\Apex/paks/Win64/root_lgnd_skins_humans_class_medium_dummy_v20_temp_w.rpak"
+      ]
+    }
+  ]
+}

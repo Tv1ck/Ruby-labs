@@ -1,0 +1,31 @@
+{
+  "added": [
+    {
+      "id": "4",
+      "name": "Diana",
+      "age": "19"
+    }
+  ],
+  "removed": [
+    {
+      "id": "3",
+      "name": "Charlie",
+      "age": "25"
+    }
+  ],
+  "changed": [
+    {
+      "id": "1",
+      "before": {
+        "id": "1",
+        "name": "Alice",
+        "age": "20"
+      },
+      "after": {
+        "id": "1",
+        "name": "Alice",
+        "age": "21"
+      }
+    }
+  ]
+}
